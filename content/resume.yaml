@@ -94,6 +94,7 @@ experience:
       - Extended Puppetlabs' Go-based PVPool controller with Kubernetes volume snapshots, cutting PVC replication for game data to near-instant.
       - Delivered sub-100ms end-to-end latency for interactive cloud gameplay.
       - Led a 3-man DevOps team for the GameHub O&O platform, directing two engineers in architecting cloud infrastructure for in-house gaming strategies.
+      - Built multi-region AWS infrastructure with Terraform and a PostgreSQL state backend for availability, security, and regulatory requirements.
 
   - company: Samsung Electronics America
     title: Engineer 2, Software Process Engineer
@@ -104,12 +105,11 @@ experience:
       products.
     highlights:
       - Ran Node.js services on AWS EKS, deployed with Helm, for Samsung's wearable B2B products. They supported health monitoring, indoor positioning, proximity detection, and contact tracing.
-      - Used MongoDB Atlas for location and sensor data in multi-tenant B2B wearable services, including heart rate, HRV, accelerometer signals, and sleep metrics.
+      - Implemented multi-tenant B2B data services using MongoDB Atlas to store wearable location and sensor data, including heart rate, HRV, accelerometer signals, and sleep metrics.
       - Used Apache Flink and Complex Event Processing (CEP) to process real-time event streams and detect patterns across wearable sensor and location data.
-      - Built a custom OAuth 2.0 authentication service integrating Samsung Account, AWS Cognito, Auth0, and Okta.
+      - Built a custom SAML, OIDC, and OAuth 2.0 authentication service integrating Samsung Account, AWS Cognito, Auth0, and Okta.
       - Contributed to security practices for infrastructure and sensitive health and biometric data, aligning system design and operational controls with HIPAA, CCPA requirements, SOC 2 controls, and NIST security frameworks.
       - Developed GraphQL APIs and reactive Java services with Spring WebFlux, MongoDB, and Kafka for wearable applications.
-      - Used Terraform to build multi-region AWS infrastructure for availability, security, and regulatory requirements.
 
   - company: First Object Inc
     title: Server Engineer
@@ -143,7 +143,7 @@ skillCategories:
   - category: Cloud & Infrastructure
     items: [AWS, Azure, OCI, Linux, Kubernetes, Helm, Docker, KubeVirt, Packer, Ceph, Terraform, Serverless Framework]
   - category: Data & Messaging
-    items: [Kafka, Kinesis, Apache Flink, MongoDB Atlas, MongoDB, Redis, MySQL, Elasticsearch, DynamoDB]
+    items: [Kafka, Kinesis, Apache Flink, MongoDB, Redis, MySQL, Elasticsearch, DynamoDB]
   - category: Observability & CI/CD
     items: [OpenTelemetry Collector, CloudWatch, Prometheus, PromQL, Grafana, AWS X-Ray, Fluent Bit, StatsD, Graphite, PagerDuty, GitLab CI/CD, GitHub Actions, Jenkins, k6]
   - category: APIs & Protocols
