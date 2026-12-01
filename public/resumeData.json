@@ -154,13 +154,13 @@
         "dateTo": "Present",
         "summary": "Lead backend and DevOps engineer on Samsung TV's interactive advertising platform, across server-side ad insertion, playable ads, and AI-driven recommendations.",
         "highlights": [
+          "Designed and built a stateless, cloud-native HLS origin service on AWS EKS for Samsung Smart TV’s FAST platform, replacing AWS Elemental MediaTailor Channel Assembly to deliver continuous, CDN-backed live linear channels with SCTE-35 and VAST dynamic ad insertion.",
+          "Built a custom Kubernetes controller with a Channel CRD that runs each linear TV channel as its own pod, automating channel provisioning and lifecycle management.",
           "Unified logs, metrics, and traces across ~20 microservices by leading OpenTelemetry adoption, replacing four separate tools (Fluent Bit, StatsD, X-Ray, Graphite/Grafana) with one collector and AWS-managed alerting integrated with PagerDuty.",
           "Led a zero-downtime Kubernetes platform modernization across seven version upgrades (1.26 to 1.33), defining a staged rollout strategy, per-step validation, and rollback procedures to mitigate production risk.",
           "Reduced AWS costs by migrating internal service traffic to VPC endpoints (75% egress savings), rightsizing instances, and automating cleanup of idle resources, with team-level budget alerts for ongoing cost visibility.",
-          "Designed and built a stateless, cloud-native HLS origin service on AWS EKS for Samsung Smart TV’s FAST platform, replacing AWS Elemental MediaTailor Channel Assembly to deliver continuous, CDN-backed live linear channels with SCTE-35 and VAST dynamic ad insertion.",
-          "Built a custom Kubernetes controller with a Channel CRD that runs each linear TV channel as its own pod, automating channel provisioning and lifecycle management.",
           "Architected and implemented a real-time event processing and analytics pipeline using AWS Kinesis, S3, Glue, and Athena, enabling playable-ad performance monitoring through QuickSight dashboards.",
-          "Developed an LLM-powered movie recommendation system using Retrieval-Augmented Generation (RAG), LangChain, Azure OpenAI, Azure AI Search, and Redis vector stores.",
+          "Developed a LLM-powered movie recommendation system using Retrieval-Augmented Generation (RAG), LangChain, Azure OpenAI, Azure AI Search, and Redis vector stores.",
           "Implemented an internal AI model gateway using LiteLLM, giving developers centralized access to Claude and Codex through Amazon Bedrock to support AI-assisted engineering workflows.",
           "Developed a React and TypeScript content management platform enabling Content Operations teams to configure and publish linear TV channels.",
           "Own CI/CD, infrastructure provisioning, and production operations for distributed services, standardizing deployments through Terraform and Helm and automating recurring incident remediation to reduce operational toil."
