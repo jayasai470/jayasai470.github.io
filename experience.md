@@ -9,11 +9,11 @@
 #### Project 1: Samsung+ (Samsung Members) – Consumer Loyalty Platform
 
 - Developed backend microservices for the Samsung+ consumer loyalty platform.
-- Designed and implemented REST APIs using Java and Dropwizard.
+- Designed and implemented REST APIs using Java and Spring Boot.
 - Developed content delivery microservices using Magnolia CMS and Elasticsearch on AWS.
 - Developed custom data migration services to migrate large volumes of user data from legacy systems to Apache Cassandra.
 
-**Technologies:** Java, Dropwizard, REST APIs, Magnolia CMS, Elasticsearch, Apache Cassandra, Redis, AWS (EC2, SNS, SQS, S3).
+**Technologies:** Java, Spring Boot, REST APIs, Magnolia CMS, Elasticsearch, Apache Cassandra, Redis, AWS (EC2, SNS, SQS, S3).
 
 #### Project 2: Samsung GearHub – B2B Wearable Platform
 
