@@ -68,8 +68,8 @@ experience:
         program guides, enabling Content Operations to republish live channels without interrupting streams.
       - Developed personalized movie recommendations using custom retrieval-augmented generation (RAG), LangChain,
         Azure OpenAI, Azure AI Search, and Redis vector search.
-      - Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude via
-        Amazon Bedrock and to Codex.
+      - Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude, codex via
+        Amazon Bedrock.
       - Owned CI/CD, infrastructure provisioning, and production operations across teams, standardizing Terraform
         and Helm deployments and automating recurring incident remediation.
   - company: Samsung Electronics America
@@ -109,8 +109,8 @@ experience:
         Android application.
       - Contributed to AWS infrastructure provisioning with Terraform and automated EKS deployments using Helm.
       - Automated React application deployments through Jenkins, Amazon S3, and CDN infrastructure.
-      - Resolved application and infrastructure scaling bottlenecks and supported production incident response
-        through PagerDuty on-call rotations.
+      - Found and fixed scaling bottlenecks during load tests, including uneven traffic routing in Traefik and DNS resolution limits, 
+        and supported production incidents through PagerDuty on-call.
   - company: First Object Inc
     title: Server Engineer
     dateFrom: Aug 2015
