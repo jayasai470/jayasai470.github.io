@@ -4,8 +4,8 @@
     "firstName": "Jaya Sai Krishna",
     "lastName": "Muppalla",
     "occupation": "Staff Software Engineer",
-    "tagline": "Backend & DevOps Engineer: distributed systems, Kubernetes, and cloud infrastructure at scale",
-    "bio": "I'm a Staff Software Engineer with over 11 years of experience designing and operating backend platforms and cloud infrastructure for Samsung Electronics. My systems are distributed and Kubernetes-native, serving interactive advertising, AI-driven recommendations, and game streaming to millions of devices across North America, South America, and Europe. I also lead the DevOps side of the work: CI/CD, observability, and infrastructure as code.",
+    "tagline": "Staff Software Engineer | Distributed Systems, Backend & Cloud Platforms",
+    "bio": "I'm a hands-on Staff Software Engineer with 11 years of experience building distributed systems and cloud platforms for Samsung products. My work spans live video, GPU-backed cloud gaming, event-driven services, and AI-powered recommendations. I lead technical design across teams and build the infrastructure, automation, and observability that keep those systems reliable in production.",
     "contactmessage": "Open to new opportunities and collaborations. If you'd like to talk about a role, a project, or just distributed systems and Kubernetes, reach out.",
     "email": "jayasai.muppalla@gmail.com",
     "phone": "214-802-7606",
@@ -23,7 +23,7 @@
       },
       {
         "name": "github",
-        "url": "http://github.com/jayasai470",
+        "url": "https://github.com/jayasai470",
         "icon": "github"
       },
       {
@@ -34,8 +34,8 @@
     ]
   },
   "resume": {
-    "skillmessage": "My work spans both ends of the stack: the Kubernetes platforms and cloud infrastructure a team depends on, and the backend services, streaming data pipelines, and applied AI/RAG features that run on top of them. I'd rather automate a problem away than write a runbook for it.",
-    "summary": "Staff Software Engineer with 11 years designing and operating distributed systems and cloud platforms for consumer products. Leads technical design and delivery across Kubernetes, event-driven services, and backend platforms, with hands-on experience integrating generative AI, retrieval-augmented generation, and vector search into product features. Owns reliability, performance, CI/CD, observability, and production operations.",
+    "skillmessage": "I design backend services and the platforms they run on, from custom Kubernetes controllers and GPU provisioning to real-time data pipelines and AI applications. I focus on reliable production systems, measurable performance improvements, and reducing operational complexity.",
+    "summary": "Staff Software Engineer with 11 years of experience building and operating distributed systems and cloud platforms for consumer and enterprise products. Experience spans Kubernetes platforms, GPU-backed cloud gaming, live video streaming, event-driven backend services, and LLM-powered applications. Leads cross-team technical design and delivery while remaining hands-on with software development, infrastructure automation, observability, cost optimization, and production reliability.",
     "education": [
       {
         "school": "University of Missouri Kansas City (UMKC)",
@@ -55,15 +55,14 @@
         "category": "Languages & Frameworks",
         "items": [
           "Java",
-          "Spring Boot",
-          "Spring WebFlux",
-          "Go",
-          "Python",
           "Node.js",
           "TypeScript",
           "React",
-          "NestJS",
+          "Go",
+          "Python",
+          "Spring Boot",
           "Express",
+          "NestJS",
           "C",
           "SQL"
         ]
@@ -74,14 +73,14 @@
           "AWS",
           "Azure",
           "OCI",
-          "Kubernetes",
-          "Terraform",
           "Linux",
-          "Docker",
+          "Kubernetes",
           "Helm",
+          "Docker",
           "KubeVirt",
-          "Ceph",
           "Packer",
+          "Ceph",
+          "Terraform",
           "Serverless Framework"
         ]
       },
@@ -90,10 +89,9 @@
         "items": [
           "Kafka",
           "Kinesis",
-          "Flink",
-          "Redis",
+          "Apache Flink",
           "MongoDB",
-          "PostgreSQL",
+          "Redis",
           "MySQL",
           "Elasticsearch",
           "DynamoDB"
@@ -105,8 +103,12 @@
           "OpenTelemetry Collector",
           "CloudWatch",
           "Prometheus",
+          "PromQL",
           "Grafana",
           "AWS X-Ray",
+          "Fluent Bit",
+          "StatsD",
+          "Graphite",
           "PagerDuty",
           "GitLab CI/CD",
           "GitHub Actions",
@@ -115,29 +117,29 @@
         ]
       },
       {
-        "category": "Security & APIs",
+        "category": "APIs & Protocols",
         "items": [
-          "IAM",
-          "SAML",
+          "REST",
+          "GraphQL",
+          "WebSocket",
+          "gRPC",
           "OAuth 2.0",
           "OIDC",
           "JWT",
-          "Keycloak",
-          "REST",
-          "GraphQL",
-          "gRPC",
-          "WebSocket",
-          "MQTT"
+          "MQTT",
+          "WebRTC",
+          "RTSP",
+          "VAST"
         ]
       },
       {
         "category": "AI & Data Retrieval",
         "items": [
           "Agentic AI",
-          "LangChain",
-          "LiteLLM",
-          "Amazon Bedrock",
           "Claude",
+          "Amazon Bedrock",
+          "Codex",
+          "LangChain",
           "Azure OpenAI",
           "Azure AI Search",
           "OpenAI API",
@@ -152,70 +154,67 @@
         "title": "Staff Engineer, Back-End Server",
         "dateFrom": "Feb 2025",
         "dateTo": "Present",
-        "summary": "Lead backend and DevOps engineer on Samsung TV's interactive advertising platform, across server-side ad insertion, playable ads, and AI-driven recommendations.",
+        "summary": "Led backend and platform engineering across Smart TV streaming and AI products, with cross-team ownership of infrastructure and production reliability.",
         "highlights": [
-          "Designed and built a stateless, cloud-native HLS origin service on AWS EKS for Samsung Smart TV’s FAST platform, replacing AWS Elemental MediaTailor Channel Assembly to deliver continuous, CDN-backed live linear channels with SCTE-35 and VAST dynamic ad insertion.",
-          "Built a custom Kubernetes controller with a Channel CRD that runs each linear TV channel as its own pod, automating channel provisioning and lifecycle management.",
-          "Unified logs, metrics, and traces across ~20 microservices by leading OpenTelemetry adoption, replacing four separate tools (Fluent Bit, StatsD, X-Ray, Graphite/Grafana) with one collector and AWS-managed alerting integrated with PagerDuty.",
-          "Led a zero-downtime Kubernetes platform modernization across seven version upgrades (1.26 to 1.33), defining a staged rollout strategy, per-step validation, and rollback procedures to mitigate production risk.",
-          "Reduced AWS costs by migrating internal service traffic to VPC endpoints (75% egress savings), rightsizing instances, and automating cleanup of idle resources, with team-level budget alerts for ongoing cost visibility.",
-          "Architected and implemented a real-time event processing and analytics pipeline using AWS Kinesis, S3, Glue, and Athena, enabling playable-ad performance monitoring through QuickSight dashboards.",
-          "Developed a LLM-powered movie recommendation system using Retrieval-Augmented Generation (RAG), LangChain, Azure OpenAI, Azure AI Search, and Redis vector stores.",
-          "Implemented an internal AI model gateway using LiteLLM, giving developers centralized access to Claude and Codex through Amazon Bedrock to support AI-assisted engineering workflows.",
-          "Developed a React and TypeScript content management platform enabling Content Operations teams to configure and publish linear TV channels.",
-          "Own CI/CD, infrastructure provisioning, and production operations for distributed services, standardizing deployments through Terraform and Helm and automating recurring incident remediation to reduce operational toil."
+          "Architected and built a stateless HLS origin on Amazon EKS, replacing AWS Elemental MediaTailor Channel Assembly with an in-house platform for continuous, CDN-backed linear TV channels and SCTE-35 ad-break signaling for downstream SSAI.",
+          "Automated linear channel provisioning and lifecycle management with a custom Kubernetes controller and Channel CRD, reconciling MySQL channel configurations with dedicated pods.",
+          "Led OpenTelemetry adoption across ~20 microservices and three projects, consolidating logs, metrics, and traces into one collector and migrating alerting to AWS-managed services and PagerDuty to preserve alerting during cluster failures.",
+          "Led seven Kubernetes minor-version upgrades (1.26 to 1.33) with zero downtime through staged rollouts, per-step validation, and rollback procedures.",
+          "Reduced internal network egress costs by 75% using VPC endpoints and routing changes. Also lowered AWS spend through instance rightsizing, automated resource cleanup, and team-level budget alerts.",
+          "Built a NestJS/MySQL backend and React/TypeScript CMS with scheduling, filler validation, and multilingual program guides, enabling Content Operations to republish live channels without interrupting streams.",
+          "Developed personalized movie recommendations using custom retrieval-augmented generation (RAG), LangChain, Azure OpenAI, Azure AI Search, and Redis vector search.",
+          "Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude via Amazon Bedrock and to Codex.",
+          "Owned CI/CD, infrastructure provisioning, and production operations across teams, standardizing Terraform and Helm deployments and automating recurring incident remediation."
         ],
         "years": "Feb 2025 – Present"
       },
       {
         "company": "Samsung Electronics America",
         "title": "Engineer 3, Software Process Engineer",
-        "dateFrom": "March 2022",
+        "dateFrom": "Mar 2022",
         "dateTo": "Jan 2025",
-        "summary": "Built and operated a low-latency, Kubernetes-based game streaming platform across AWS and OCI, including GPU virtualization, custom controllers, and shared storage.",
+        "summary": "Built GPU-backed cloud gaming infrastructure across AWS and OCI and interactive advertising services for Samsung TVs.",
         "highlights": [
-          "Designed and implemented multi-region AWS infrastructure using Terraform with a PostgreSQL state backend, addressing high availability, infrastructure security, and regulatory requirements.",
-          "Developed a custom Kubernetes controller in Go to automate host-port allocation and external connectivity for game machines, reducing infrastructure costs. Containerized Windows games to run on Linux using Wine.",
-          "Extended Puppetlabs' Go-based PVPool controller with Kubernetes volume snapshots, cutting PVC replication for game data to near-instant.",
-          "Delivered sub-100ms end-to-end latency for interactive cloud gameplay.",
-          "Automated GPU-backed virtual game machine provisioning with KubeVirt (Kubernetes + VMs) across AWS and OCI bare-metal, running games on NVIDIA and AMD GPUs via vGPU/SR-IOV on Windows and Linux.",
-          "Automated EKS/OKE machine image builds with Packer (qcow2), including host GPU driver management.",
-          "Integrated NVIDIA Device Plugin and NVIDIA GPU Operator into Kubernetes environments to support GPU resource discovery, allocation, and lifecycle management for GPU workloads.",
-          "Designed, deployed, and operated a Rook/Ceph distributed storage cluster to provide Read-Only-Many (ROX) persistent volumes, addressing limitations in native AWS storage capabilities.",
-          "Designed and implemented a federated authentication service using SAML, OIDC, and OAuth 2.0, integrating Samsung Account, AWS Cognito, Auth0, and Okta to provide unified sign-in across platform services.",
-          "Led a three-engineer DevOps team responsible for architecting and operating cloud infrastructure for Samsung's GameHub platform, guiding technical design, infrastructure automation, and engineering delivery."
+          "Delivered sub-100 ms end-to-end latency for interactive AAA cloud gaming on Samsung TVs, contributing to custom RTSP and WebRTC streaming clients and servers.",
+          "Introduced KubeVirt and built a NestJS control API that launches, tracks, and tears down GPU-backed gaming VMs on Kubernetes across AWS and OCI bare metal, running Windows and Linux games on NVIDIA vGPU and AMD GPUs (SR-IOV) to improve GPU utilization.",
+          "Integrated NVIDIA Device Plugin and GPU Operator for GPU discovery, allocation, and lifecycle management. Automated EKS/OKE host and QCOW2 VM image builds using Packer.",
+          "Developed custom Kubernetes controllers in Go, including a host-port controller that automates port allocation and external connectivity for game machines to reduce networking costs, and a volume-pool controller with snapshot-based PVC replication, making game-data volumes available to new game machines near-instantly.",
+          "Designed and operated Rook/Ceph storage cluster for shared ReadOnlyMany volumes that AWS did not support natively.",
+          "Led a three-engineer DevOps team in designing and operating multi-region AWS infrastructure with Terraform, addressing high availability, security, and regulatory requirements.",
+          "Designed a federated authentication service using SAML, OIDC, and OAuth 2.0, integrating Samsung Account, AWS Cognito, Auth0, and Okta for unified sign-in.",
+          "Built a VAST-compliant Node.js/NestJS ad service on EKS, enabling interactive mini-game campaigns on Samsung TV Plus and capturing ad impressions, completions, and clicks.",
+          "Built a real-time ad engagement analytics pipeline with Kinesis, S3, Glue, and Athena, enabling campaign performance reporting through QuickSight."
         ],
-        "years": "March 2022 – Jan 2025"
+        "years": "Mar 2022 – Jan 2025"
       },
       {
         "company": "Samsung Electronics America",
         "title": "Engineer 2, Software Process Engineer",
-        "dateFrom": "July 2019",
+        "dateFrom": "Jul 2019",
         "dateTo": "Feb 2022",
-        "summary": "Developed reactive microservices and real-time stream processing for wearable and B2B products.",
+        "summary": "Developed backend services, publishing tools, and production infrastructure for Samsung Podcast.",
         "highlights": [
-          "Developed reactive Java microservices using Spring WebFlux, Kafka, and MongoDB, exposing GraphQL APIs and supporting event-driven processing for wearable applications.",
-          "Developed and operated Node.js microservices on Amazon EKS using Helm, supporting Samsung's B2B wearable applications for health monitoring, indoor positioning, proximity detection, and contact tracing.",
-          "Implemented multi-tenant B2B data services using MongoDB Atlas to store wearable location and sensor data, including heart rate, HRV, accelerometer signals, and sleep metrics.",
-          "Implemented real-time stream processing pipelines using Apache Flink and Complex Event Processing (CEP) to detect event patterns across wearable sensor and location data.",
-          "Used Keycloak for identity and access management (IAM) and single sign-on (SSO) across Samsung's wearable B2B applications, securing access to health and biometric data.",
-          "Contributed to security practices for infrastructure and sensitive health and biometric data, aligning system design and operational controls with HIPAA, CCPA requirements, SOC 2 controls, and NIST security frameworks."
+          "Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content to the Samsung Podcast Android application.",
+          "Contributed to AWS infrastructure provisioning with Terraform and automated EKS deployments using Helm.",
+          "Automated React application deployments through Jenkins, Amazon S3, and CDN infrastructure.",
+          "Resolved application and infrastructure scaling bottlenecks and supported production incident response through PagerDuty on-call rotations."
         ],
-        "years": "July 2019 – Feb 2022"
+        "years": "Jul 2019 – Feb 2022"
       },
       {
         "company": "First Object Inc",
         "title": "Server Engineer",
         "dateFrom": "Aug 2015",
-        "dateTo": "July 2019",
-        "summary": "Delivered geospatial, serverless backend services and full-stack applications across global regions.",
+        "dateTo": "Jul 2019",
+        "summary": "Contracted to Samsung Electronics America to build consumer loyalty services and enterprise wearable applications from prototype to production.",
         "highlights": [
-          "Client: Samsung Electronics America.",
-          "Developed and deployed multi-region serverless AWS applications using geospatial queries and geohashing for real-time geofence and location-based alerts.",
-          "Developed Java Spring Boot microservices and event-driven IoT applications using MQTT for device communication.",
-          "Built a real-time UI with Meteor, Handlebars, and MongoDB, and contributed to Magnolia CMS and Kafka streaming."
+          "Built Java Spring Boot REST APIs and Magnolia CMS/Elasticsearch content services for Samsung+. Developed custom services to migrate legacy user data to Apache Cassandra.",
+          "Prototyped wearable sensor collection in C on Tizen and deployed a multi-region serverless backend with API Gateway, Lambda, and DynamoDB.",
+          "Evolved the wearable prototype into multi-tenant Java/Spring Boot services on Amazon ECS with MongoDB Atlas, supporting biometric data, customer-specific features, and real-time dashboards.",
+          "Processed sensor and location streams with Kafka, Kinesis, Flink CEP, and MQTT. Used geospatial queries for geofence alerts and built map features with OpenStreetMap, Leaflet, Google Maps, and HERE Maps, alongside beacon-based indoor positioning.",
+          "Implemented Keycloak-based identity and single sign-on using OAuth 2.0, JWT, and SAML to secure enterprise access to sensitive biometric data."
         ],
-        "years": "Aug 2015 – July 2019"
+        "years": "Aug 2015 – Jul 2019"
       }
     ]
   },
@@ -229,7 +228,7 @@
         "SCTE-35",
         "HLS"
       ],
-      "summary": "In-house linear channel origin for Samsung Smart TVs' FAST service, built in place of AWS Elemental MediaTailor Channel Assembly, assembling looping and scheduled playlists for ambient channels into continuous live channels, with server-side ad insertion and live, in-place channel editing with zero downtime."
+      "summary": "In-house HLS origin for Samsung Smart TV FAST channels, replacing AWS Elemental MediaTailor Channel Assembly with scheduled and looping playlists, SCTE-35 ad break signaling, automated channel provisioning, and live channel editing without stream interruption."
     },
     {
       "title": "Playable Ads & Mini-Games Platform",
@@ -249,7 +248,7 @@
         "RAG",
         "Vector Search"
       ],
-      "summary": "GPT-based recommendation system using custom Retrieval-Augmented Generation to deliver personalized movie suggestions, with Azure AI Search and Redis vector stores for retrieval and OpenTelemetry for unified observability."
+      "summary": "Personalized movie recommendations using custom RAG techniques, LangChain, Azure OpenAI, Azure AI Search, and Redis vector stores."
     },
     {
       "title": "Cloud Game Streaming Infrastructure",
@@ -262,24 +261,25 @@
       "summary": "Low-latency game streaming platform with automated virtual machine provisioning across AWS and OCI bare-metal, GPU virtualization via vGPU/SR-IOV, and a custom Rook + Ceph storage cluster for shared persistent volumes."
     },
     {
-      "title": "Reactive Wearables & IoT Backend",
+      "title": "Enterprise Wearables & IoT Backend",
       "tags": [
-        "Spring WebFlux",
+        "Spring Boot",
         "Kafka",
         "Flink",
-        "Serverless"
+        "MongoDB Atlas",
+        "ECS"
       ],
-      "summary": "Event-driven microservices and real-time stream processing for wearable device platforms, including indoor positioning, contact tracing, and Function-as-a-Service deployments on AWS."
+      "summary": "Multi-tenant wearable services evolved from a Tizen proof of concept into a multi-region AWS platform, with real-time biometric and location processing, geofencing, indoor positioning, and interactive maps."
     },
     {
-      "title": "Global Serverless Geospatial Backend",
+      "title": "Samsung Podcast Platform",
       "tags": [
-        "AWS",
-        "GeoHashing",
-        "Spring Boot",
-        "MQTT"
+        "Node.js",
+        "NestJS",
+        "React",
+        "EKS"
       ],
-      "summary": "Multi-region serverless backend powering geofence and location-based alerts, using GeoHashing and mapping API integrations across OpenStreetMap, Google Maps, and HERE Maps."
+      "summary": "Backend REST APIs and a custom content management platform for publishing podcasts to Android, with automated cloud infrastructure and application deployments."
     }
   ]
 }
