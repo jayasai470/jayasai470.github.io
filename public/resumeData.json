@@ -158,7 +158,7 @@
         "highlights": [
           "Architected and built a stateless HLS origin on Amazon EKS, replacing AWS Elemental MediaTailor Channel Assembly with an in-house platform for continuous, CDN-backed linear TV channels and SCTE-35 ad-break signaling for downstream SSAI.",
           "Automated linear channel provisioning and lifecycle management with a custom Kubernetes controller and Channel CRD, reconciling MySQL channel configurations with dedicated pods.",
-          "Led OpenTelemetry adoption across ~20 microservices and three projects, consolidating logs, metrics, and traces into one collector and migrating alerting to AWS-managed services and PagerDuty to preserve alerting during cluster failures.",
+          "Led OpenTelemetry adoption across ~20 microservices and three projects, consolidating logs, metrics, and traces into one collector and migrating alerting to AWS-managed services and PagerDuty based on-call",
           "Led seven Kubernetes minor-version upgrades (1.26 to 1.33) with zero downtime through staged rollouts, per-step validation, and rollback procedures.",
           "Reduced internal network egress costs by 75% using VPC endpoints and routing changes. Also lowered AWS spend through instance rightsizing, automated resource cleanup, and team-level budget alerts.",
           "Built a NestJS/MySQL backend and React/TypeScript CMS with scheduling, filler validation, and multilingual program guides, enabling Content Operations to republish live channels without interrupting streams.",
