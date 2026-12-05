@@ -90,7 +90,7 @@
           "Kafka",
           "Kinesis",
           "Apache Flink",
-          "MongoDB",
+          "MongoDB Atlas",
           "Redis",
           "MySQL",
           "Elasticsearch",
@@ -121,15 +121,11 @@
         "items": [
           "REST",
           "GraphQL",
-          "WebSocket",
           "gRPC",
-          "OAuth 2.0",
-          "OIDC",
-          "JWT",
+          "WebSocket",
           "MQTT",
           "WebRTC",
-          "RTSP",
-          "VAST"
+          "RTSP"
         ]
       },
       {
@@ -163,7 +159,7 @@
           "Reduced internal network egress costs by 75% using VPC endpoints and routing changes. Also lowered AWS spend through instance rightsizing, automated resource cleanup, and team-level budget alerts.",
           "Built a NestJS/MySQL backend and React/TypeScript CMS with scheduling, filler validation, and multilingual program guides, enabling Content Operations to republish live channels without interrupting streams.",
           "Developed personalized movie recommendations using custom retrieval-augmented generation (RAG), LangChain, Azure OpenAI, Azure AI Search, and Redis vector search.",
-          "Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude via Amazon Bedrock and to Codex.",
+          "Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude, codex via Amazon Bedrock.",
           "Owned CI/CD, infrastructure provisioning, and production operations across teams, standardizing Terraform and Helm deployments and automating recurring incident remediation."
         ],
         "years": "Feb 2025 – Present"
@@ -194,10 +190,10 @@
         "dateTo": "Feb 2022",
         "summary": "Developed backend services, publishing tools, and production infrastructure for Samsung Podcast.",
         "highlights": [
-          "Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content to the Samsung Podcast Android application.",
+          "Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content for the Samsung Podcast Android application.",
           "Contributed to AWS infrastructure provisioning with Terraform and automated EKS deployments using Helm.",
           "Automated React application deployments through Jenkins, Amazon S3, and CDN infrastructure.",
-          "Resolved application and infrastructure scaling bottlenecks and supported production incident response through PagerDuty on-call rotations."
+          "Found and fixed scaling bottlenecks during load tests, including uneven traffic routing in Traefik and DNS resolution limits, and supported production incidents through PagerDuty on-call."
         ],
         "years": "Jul 2019 – Feb 2022"
       },
