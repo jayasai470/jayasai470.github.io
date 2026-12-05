@@ -39,7 +39,7 @@ skillmessage: >-
   improvements, and reducing operational complexity.
 summary: >-
   Staff Software Engineer with 11 years of experience building and operating distributed
-  systems and cloud platforms for consumer and enterprise products. Experience spans
+  systems and cloud platforms for consumer and enterprise services. Experience spans
   Kubernetes platforms, GPU-backed cloud gaming, live video streaming, event-driven
   backend services, and LLM-powered applications. Leads cross-team technical design
   and delivery while remaining hands-on with software development, infrastructure
@@ -56,20 +56,20 @@ experience:
       - Architected and built a stateless HLS origin on Amazon EKS, replacing AWS Elemental MediaTailor Channel
         Assembly with an in-house platform for continuous, CDN-backed linear TV channels and SCTE-35 ad-break
         signaling for downstream SSAI.
-      - Automated linear channel provisioning and lifecycle management with a custom Kubernetes controller and
-        Channel CRD, reconciling MySQL channel configurations with dedicated pods.
+      - Built a custom Kubernetes ChannelSet controller to provision and manage linear TV channels, launching
+        each channel in its own pod.
       - Led OpenTelemetry adoption across ~20 microservices and three projects, consolidating logs, metrics, and
-        traces into one collector and migrating alerting to AWS-managed services and PagerDuty based on-call
-      - Led seven Kubernetes minor-version upgrades (1.26 to 1.33) with zero downtime through staged rollouts,
-        per-step validation, and rollback procedures.
+        traces into one collector and migrating alerting to AWS-managed services and PagerDuty based on-call.
       - Reduced internal network egress costs by 75% using VPC endpoints and routing changes. Also lowered AWS spend
         through instance rightsizing, automated resource cleanup, and team-level budget alerts.
-      - Built a NestJS/MySQL backend and React/TypeScript CMS with scheduling, filler validation, and multilingual
-        program guides, enabling Content Operations to republish live channels without interrupting streams.
+      - Built a NestJS/MySQL backend and React/TypeScript CMS with channel setup, scheduling, and EPG generations.
       - Developed personalized movie recommendations using custom retrieval-augmented generation (RAG), LangChain,
-        Azure OpenAI, Azure AI Search, and Redis vector search.
-      - Implemented a centralized LiteLLM gateway for AI-assisted engineering, providing access to Claude, codex via
-        Amazon Bedrock.
+        Azure OpenAI and Redis vector search.
+      - Built a NestJS ad service on Amazon EKS that generated VAST ad tags for interactive mini-game campaigns
+        on Samsung TV Plus. Captured impressions, completions, and clicks and fed them into a Kinesis, S3, Glue, and
+        Athena pipeline for campaign reporting in QuickSight.
+      - Created a custom runbook for Amazon EKS and used it to lead Kubernetes upgrades from 1.26 to 1.35
+        without downtime.
       - Owned CI/CD, infrastructure provisioning, and production operations across teams, standardizing Terraform
         and Helm deployments and automating recurring incident remediation.
   - company: Samsung Electronics America
@@ -83,21 +83,18 @@ experience:
       - Delivered sub-100 ms end-to-end latency for interactive AAA cloud gaming on Samsung TVs, contributing
         to custom RTSP and WebRTC streaming clients and servers.
       - Introduced KubeVirt and built a NestJS control API that launches, tracks, and tears down GPU-backed gaming VMs on Kubernetes 
-        across AWS and OCI bare metal, running Windows and Linux games on NVIDIA vGPU and AMD GPUs (SR-IOV) to improve GPU utilization.
+        across AWS and OCI bare metal, running Windows and Linux games on NVIDIA vGPU to improve GPU utilization.
       - Integrated NVIDIA Device Plugin and GPU Operator for GPU discovery, allocation, and lifecycle management.
         Automated EKS/OKE host and QCOW2 VM image builds using Packer.
       - Developed custom Kubernetes controllers in Go, including a host-port controller that automates port allocation 
         and external connectivity for game machines to reduce networking costs, and a
         volume-pool controller with snapshot-based PVC replication, making game-data volumes available to new game machines near-instantly.
-      - Designed and operated Rook/Ceph storage cluster for shared ReadOnlyMany volumes that AWS did not support natively.  
+      - Designed and operated a Rook/Ceph cluster providing shared ReadOnlyMany volumes so that many game VMs could mount the same golden game-data 
+        volume without write risk, which EFS's ReadWriteMany-only mode could not provide.
       - Led a three-engineer DevOps team in designing and operating multi-region AWS infrastructure with Terraform,
         addressing high availability, security, and regulatory requirements.
       - Designed a federated authentication service using SAML, OIDC, and OAuth 2.0, integrating Samsung Account,
         AWS Cognito, Auth0, and Okta for unified sign-in.
-      - Built a VAST-compliant Node.js/NestJS ad service on EKS, enabling interactive mini-game campaigns on Samsung
-        TV Plus and capturing ad impressions, completions, and clicks.
-      - Built a real-time ad engagement analytics pipeline with Kinesis, S3, Glue, and Athena, enabling campaign
-        performance reporting through QuickSight.
   - company: Samsung Electronics America
     title: Engineer 2, Software Process Engineer
     dateFrom: Jul 2019
@@ -145,15 +142,14 @@ skillCategories:
   - category: Cloud & Infrastructure
     items: [AWS, Azure, OCI, Linux, Kubernetes, Helm, Docker, KubeVirt, Packer, Ceph, Terraform, Serverless Framework]
   - category: Data & Messaging
-    items: [Kafka, Kinesis, Apache Flink, MongoDB Atlas, Redis, MySQL, Elasticsearch, DynamoDB]
+    items: [Kafka, Kinesis, Apache Flink, MongoDB, Redis, MySQL, Elasticsearch, DynamoDB]
   - category: Observability & CI/CD
-    items: [OpenTelemetry Collector, CloudWatch, Prometheus, PromQL, Grafana, AWS X-Ray, Fluent Bit, StatsD, Graphite,
-      PagerDuty, GitLab CI/CD, GitHub Actions, Jenkins, k6]
-  - category: APIs & Protocols
-    items: [REST, GraphQL, gRPC, WebSocket, MQTT, WebRTC, RTSP]
-  - category: AI & Data Retrieval
-    items: [Agentic AI, Claude, Amazon Bedrock, Codex, LangChain, Azure OpenAI, Azure AI Search, OpenAI API,
-      Retrieval-Augmented Generation (RAG), Vector Search]
+    items: [OpenTelemetry Collector, CloudWatch, Prometheus, Grafana, AWS X-Ray,
+      PagerDuty, GitLab CI/CD, GitHub Actions, Jenkins]
+  - category: APIs & Networking
+    items: [REST, GraphQL, gRPC, WebSocket, MQTT, WebRTC, RTSP, HLS]
+  - category: AI & Retrieval
+    items: [LangChain, Azure OpenAI, Azure AI Search, Redis Vector Search, Amazon Bedrock, RAG]
 projects:
   - title: FAST Channel Origin
     tags: [Node.js, NestJS, Kubernetes, SCTE-35, HLS]
