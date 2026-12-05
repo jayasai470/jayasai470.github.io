@@ -28,10 +28,9 @@ reliable") shows up twice.
 - `main.resumedownload` is both the downloaded filename *and* the output path
   `scripts/build-resume.cjs` writes the PDF to (derived from this field, not
   hardcoded) — keep it a real, professional filename.
-- `main.social` entries with `icon: linkedin` / `icon: github` are automatically
-  pulled into the resume's contact line (as plain `linkedin.com/in/...` /
-  `github.com/...` text, protocol and `www.` stripped) — add/remove them there,
-  nothing in `resume.hbs` needs to change.
+- The `main.social` entry with `icon: linkedin` is automatically pulled into the
+  resume's contact line as plain `linkedin.com/in/...` text. GitHub remains a
+  portfolio link and is not shown on the resume.
 - Consecutive `experience` entries with the exact same `company` string are grouped
   under one company heading in the PDF (e.g. three promotions at the same employer
   render as one heading with nested roles instead of repeating the company name).

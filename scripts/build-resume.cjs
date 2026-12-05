@@ -35,14 +35,11 @@ function displayUrl(url) {
 function withSocialLinks(main) {
   const social = main.social || [];
   const linkedin = social.find((s) => s.icon === 'linkedin');
-  const github = social.find((s) => s.icon === 'github');
   return {
     ...main,
     websiteDisplay: main.website ? displayUrl(main.website) : null,
     linkedinUrl: linkedin?.url ?? null,
     linkedinDisplay: linkedin ? displayUrl(linkedin.url) : null,
-    githubUrl: github?.url ?? null,
-    githubDisplay: github ? displayUrl(github.url) : null,
   };
 }
 

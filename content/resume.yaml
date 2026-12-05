@@ -105,7 +105,7 @@ experience:
     summary: >-
       Developed backend services, publishing tools, and production infrastructure for Samsung Podcast.
     highlights:
-      - Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content to the Samsung Podcast
+      - Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content for the Samsung Podcast
         Android application.
       - Contributed to AWS infrastructure provisioning with Terraform and automated EKS deployments using Helm.
       - Automated React application deployments through Jenkins, Amazon S3, and CDN infrastructure.
@@ -145,12 +145,12 @@ skillCategories:
   - category: Cloud & Infrastructure
     items: [AWS, Azure, OCI, Linux, Kubernetes, Helm, Docker, KubeVirt, Packer, Ceph, Terraform, Serverless Framework]
   - category: Data & Messaging
-    items: [Kafka, Kinesis, Apache Flink, MongoDB, Redis, MySQL, Elasticsearch, DynamoDB]
+    items: [Kafka, Kinesis, Apache Flink, MongoDB Atlas, Redis, MySQL, Elasticsearch, DynamoDB]
   - category: Observability & CI/CD
     items: [OpenTelemetry Collector, CloudWatch, Prometheus, PromQL, Grafana, AWS X-Ray, Fluent Bit, StatsD, Graphite,
       PagerDuty, GitLab CI/CD, GitHub Actions, Jenkins, k6]
   - category: APIs & Protocols
-    items: [REST, GraphQL, WebSocket, gRPC, OAuth 2.0, OIDC, JWT, MQTT, WebRTC, RTSP, VAST]
+    items: [REST, GraphQL, gRPC, WebSocket, MQTT, WebRTC, RTSP]
   - category: AI & Data Retrieval
     items: [Agentic AI, Claude, Amazon Bedrock, Codex, LangChain, Azure OpenAI, Azure AI Search, OpenAI API,
       Retrieval-Augmented Generation (RAG), Vector Search]
