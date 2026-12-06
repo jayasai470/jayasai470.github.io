@@ -56,15 +56,14 @@
         "items": [
           "Java",
           "Node.js",
-          "TypeScript",
-          "React",
           "Go",
           "Python",
-          "Spring Boot",
-          "Express",
-          "NestJS",
           "C",
-          "SQL"
+          "SQL",
+          "Spring Boot",
+          "NestJS",
+          "Express",
+          "React"
         ]
       },
       {
@@ -75,33 +74,33 @@
           "OCI",
           "Linux",
           "Kubernetes",
-          "Helm",
           "Docker",
-          "KubeVirt",
-          "Packer",
-          "Ceph",
+          "Helm",
           "Terraform",
+          "Packer",
+          "KubeVirt",
           "Serverless Framework"
         ]
       },
       {
-        "category": "Data & Messaging",
+        "category": "Databases & Data Processing",
         "items": [
-          "Kafka",
-          "Kinesis",
-          "Apache Flink",
           "MongoDB",
           "Redis",
           "MySQL",
           "Elasticsearch",
-          "DynamoDB"
+          "DynamoDB",
+          "Cassandra",
+          "Kafka",
+          "Amazon Kinesis",
+          "Apache Flink"
         ]
       },
       {
         "category": "Observability & CI/CD",
         "items": [
-          "OpenTelemetry Collector",
-          "CloudWatch",
+          "OpenTelemetry",
+          "Amazon CloudWatch",
           "Prometheus",
           "Grafana",
           "AWS X-Ray",
@@ -112,16 +111,24 @@
         ]
       },
       {
-        "category": "APIs & Networking",
+        "category": "API Design & Communication",
         "items": [
           "REST",
           "GraphQL",
           "gRPC",
           "WebSocket",
-          "MQTT",
+          "MQTT"
+        ]
+      },
+      {
+        "category": "Media Streaming & Advertising",
+        "items": [
           "WebRTC",
           "RTSP",
-          "HLS"
+          "HLS",
+          "SCTE-35",
+          "VAST",
+          "SSAI"
         ]
       },
       {
@@ -144,15 +151,15 @@
         "dateTo": "Present",
         "summary": "Led backend and platform engineering across Smart TV streaming and AI products, with cross-team ownership of infrastructure and production reliability.",
         "highlights": [
-          "Architected and built a stateless HLS origin on Amazon EKS, replacing AWS Elemental MediaTailor Channel Assembly with an in-house platform for continuous, CDN-backed linear TV channels and SCTE-35 ad-break signaling for downstream SSAI.",
-          "Built a custom Kubernetes ChannelSet controller to provision and manage linear TV channels, launching each channel in its own pod.",
-          "Led OpenTelemetry adoption across ~20 microservices and three projects, consolidating logs, metrics, and traces into one collector and migrating alerting to AWS-managed services and PagerDuty based on-call.",
-          "Reduced internal network egress costs by 75% using VPC endpoints and routing changes. Also lowered AWS spend through instance rightsizing, automated resource cleanup, and team-level budget alerts.",
-          "Built a NestJS/MySQL backend and React/TypeScript CMS with channel setup, scheduling, and EPG generations.",
-          "Developed personalized movie recommendations using custom retrieval-augmented generation (RAG), LangChain, Azure OpenAI and Redis vector search.",
-          "Built a NestJS ad service on Amazon EKS that generated VAST ad tags for interactive mini-game campaigns on Samsung TV Plus. Captured impressions, completions, and clicks and fed them into a Kinesis, S3, Glue, and Athena pipeline for campaign reporting in QuickSight.",
-          "Created a custom runbook for Amazon EKS and used it to lead Kubernetes upgrades from 1.26 to 1.35 without downtime.",
-          "Owned CI/CD, infrastructure provisioning, and production operations across teams, standardizing Terraform and Helm deployments and automating recurring incident remediation."
+          "Designed and built an in-house HLS origin on Amazon EKS to replace AWS Elemental MediaTailor Channel Assembly, generating continuous linear TV streams with CDN delivery and SCTE-35 ad-break signaling for downstream server-side ad insertion (SSAI).",
+          "Developed a custom Kubernetes ChannelSet controller to automate linear TV channel provisioning and lifecycle management, running each channel as an isolated Kubernetes workload.",
+          "Led OpenTelemetry adoption across ~20 microservices spanning three projects, unifying logs, metrics, and traces through the OpenTelemetry Collector and migrating telemetry storage and alerting to AWS-managed services with PagerDuty integration.",
+          "Reduced AWS network costs by 75% by adding VPC endpoints for S3 and changing routing so traffic avoided NAT gateways. Also lowered AWS spend through instance rightsizing, automated resource cleanup, and team-level budget alerts.",
+          "Built a content operations platform with NestJS, MySQL, React, and TypeScript, enabling channel configuration, program scheduling, and electronic program guide (EPG) generation.",
+          "Developed a LLM-powered movie recommendation system using retrieval-augmented generation (RAG), LangChain, Azure OpenAI, and Redis vector search.",
+          "Developed an ad service on Amazon EKS that generates VAST ad tags for interactive mini-game campaigns on Samsung TV Plus, and streams impression, completion and click events through Kinesis, S3, Glue and Athena into QuickSight campaign reporting.",
+          "Led zero-downtime Amazon EKS modernization across nine Kubernetes minor-version upgrades (1.26–1.35), developing a repeatable upgrade runbook to standardize production migrations.",
+          "Standardized infrastructure provisioning and application deployments across engineering teams using Terraform and Helm, while owning CI/CD, production operations, and automation of recurring incident remediation."
         ],
         "years": "Feb 2025 – Present"
       },
@@ -163,13 +170,14 @@
         "dateTo": "Jan 2025",
         "summary": "Built GPU-backed cloud gaming infrastructure across AWS and OCI and interactive advertising services for Samsung TVs.",
         "highlights": [
-          "Delivered sub-100 ms end-to-end latency for interactive AAA cloud gaming on Samsung TVs, contributing to custom RTSP and WebRTC streaming clients and servers.",
-          "Introduced KubeVirt and built a NestJS control API that launches, tracks, and tears down GPU-backed gaming VMs on Kubernetes across AWS and OCI bare metal, running Windows and Linux games on NVIDIA vGPU to improve GPU utilization.",
-          "Integrated NVIDIA Device Plugin and GPU Operator for GPU discovery, allocation, and lifecycle management. Automated EKS/OKE host and QCOW2 VM image builds using Packer.",
-          "Developed custom Kubernetes controllers in Go, including a host-port controller that automates port allocation and external connectivity for game machines to reduce networking costs, and a volume-pool controller with snapshot-based PVC replication, making game-data volumes available to new game machines near-instantly.",
+          "Achieved sub-100 ms end-to-end latency for AAA cloud gaming on Samsung TVs through GPU-backed infrastructure optimization and contributions to custom RTSP and WebRTC streaming clients and servers.",
+          "Introduced KubeVirt and developed a NestJS control-plane API to manage the lifecycle of GPU-backed Windows and Linux gaming VMs on Kubernetes across AWS and OCI bare-metal infrastructure, using NVIDIA vGPU to improve GPU utilization.",
+          "Automated Packer-based image builds for EKS and OKE worker nodes and QCOW2 gaming VMs, including host GPU drivers, guest GPU drivers, and NVIDIA vGPU licensing configuration.",
+          "Designed and developed a custom Kubernetes host-port controller in Go to enable direct connectivity to GPU-backed gaming VMs, eliminating unnecessary load balancer hops, reducing streaming latency, and lowering infrastructure costs.",
+          "Extended a Kubernetes volume-pool controller in Go with snapshot-based PVC provisioning, making pre-populated game-data volumes available to new gaming VMs near-instantly.",
           "Designed and operated a Rook/Ceph cluster providing shared ReadOnlyMany volumes so that many game VMs could mount the same golden game-data volume without write risk, which EFS's ReadWriteMany-only mode could not provide.",
-          "Led a three-engineer DevOps team in designing and operating multi-region AWS infrastructure with Terraform, addressing high availability, security, and regulatory requirements.",
-          "Designed a federated authentication service using SAML, OIDC, and OAuth 2.0, integrating Samsung Account, AWS Cognito, Auth0, and Okta for unified sign-in."
+          "Led a three-engineer DevOps team responsible for designing, provisioning, and operating multi-region AWS infrastructure using Terraform, meeting high-availability, security, and regulatory requirements.",
+          "Designed a federated identity and access service using SAML, OpenID Connect, and OAuth 2.0, integrating Samsung Account, Amazon Cognito, Auth0, and Okta to enable unified sign-in."
         ],
         "years": "Mar 2022 – Jan 2025"
       },
@@ -180,9 +188,8 @@
         "dateTo": "Feb 2022",
         "summary": "Developed backend services, publishing tools, and production infrastructure for Samsung Podcast.",
         "highlights": [
-          "Built Node.js/NestJS REST APIs and a custom React CMS to manage and publish content for the Samsung Podcast Android application.",
-          "Contributed to AWS infrastructure provisioning with Terraform and automated EKS deployments using Helm.",
-          "Automated React application deployments through Jenkins, Amazon S3, and CDN infrastructure.",
+          "Developed Node.js/NestJS REST APIs and a custom React CMS for content management and publishing on the Samsung Podcast Android application.",
+          "Automated AWS infrastructure provisioning and application deployments using Terraform, Helm, and Jenkins, supporting Kubernetes-hosted backend services and CDN-backed React applications.",
           "Found and fixed scaling bottlenecks during load tests, including uneven traffic routing in Traefik and DNS resolution limits, and supported production incidents through PagerDuty on-call."
         ],
         "years": "Jul 2019 – Feb 2022"
