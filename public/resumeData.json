@@ -205,7 +205,8 @@
           "Prototyped wearable sensor collection in C on Tizen and deployed a multi-region serverless backend with API Gateway, Lambda, and DynamoDB.",
           "Evolved the wearable prototype into multi-tenant Java/Spring Boot services on Amazon ECS with MongoDB Atlas, supporting biometric data, customer-specific features, and real-time dashboards.",
           "Processed sensor and location streams with Kafka, Kinesis, Flink CEP, and MQTT. Used geospatial queries for geofence alerts and built map features with OpenStreetMap, Leaflet, Google Maps, and HERE Maps, alongside beacon-based indoor positioning.",
-          "Implemented Keycloak-based identity and single sign-on using OAuth 2.0, JWT, and SAML to secure enterprise access to sensitive biometric data."
+          "Implemented Keycloak-based identity and single sign-on using OAuth 2.0, JWT, and SAML to secure enterprise access to sensitive biometric data.",
+          "Worked directly with enterprise customers to define wearable use cases and translate their requirements into tenant-specific features and dashboards."
         ],
         "years": "Aug 2015 – Jul 2019"
       }

@@ -118,6 +118,8 @@ experience:
         beacon-based indoor positioning.
       - Implemented Keycloak-based identity and single sign-on using OAuth 2.0, JWT, and SAML to secure enterprise
         access to sensitive biometric data.
+      - Worked directly with enterprise customers to define wearable use cases and translate their requirements into 
+        tenant-specific features and dashboards.
 education:
   - school: University of Missouri Kansas City (UMKC)
     degree: Master of Science, Computer Science
